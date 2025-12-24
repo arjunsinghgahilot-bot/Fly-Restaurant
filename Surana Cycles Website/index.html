@@ -1,18 +1,31 @@
-<!DOCTY<html lang="en">
-PE html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1"/>
-    <title>Surana Cycles - Your Ultimate Riding Partner</title>
-    <link rel="stylesheet" href="styles.css"/>
-</head>
-    <header class="main-header">
-        <div class="logo">
-    <a href="index.html">
-        <img src="images/Logo.jpg" alt="Surana Cycles">
-    </a>
-</div>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surana Cycles | Your Ultimate Riding Partner</title>
 
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="main-header">
+    <div class="header-container">
+
+        <!-- Logo -->
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/Logo.jpg" alt="Surana Cycles Logo">
+            </a>
+        </div>
+
+        <!-- Navigation -->
         <nav class="main-nav">
             <ul>
                 <li><a class="active" href="index.html">Home</a></li>
@@ -24,149 +37,152 @@ PE html>
                 <li><a href="storelocator.html">Store Locator</a></li>
                 <li><a href="blog.html">Blog</a></li>
                 <li><a href="about.html">About Us</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
+
+        <!-- Utility -->
         <div class="utility-nav">
-            <a class="user-link" href="user.html">User / Account</a>
-            <button class="mobile-menu-toggle">Menu</button>
-        </div>
-    </header>
-
-    <main>
-        <section class="hero-banner container">
-
-        <div class="hero-content">
-            <h2>Ride Further. Live Better.</h2>
-            <p>Explore the finest selection of road, mountain, and hybrid cycles built for performance and adventure.</p>
-            <a class="cta-button" href="categories.html">Shop All Cycles</a>
+            <a href="user.html" class="user-link">Account</a>
+            <button class="mobile-menu-toggle">☰</button>
         </div>
 
-        <!-- CAROUSEL -->
-        <div class="carousel">
+    </div>
+</header>
 
-            <div class="carousel-track" id="carouselTrack">
-                <img src="images/cyclist-riding-bike-open-road.webp" class="slide">
-                <img src="images/mountain bike cycle.jpg" class="slide">
-                <img src="images/hybrid bikecycle.avif" class="slide">
-            </div>
+<!-- ================= MAIN ================= -->
+<main>
 
-            <button class="carousel-btn prev" id="prevBtn">❮</button>
-            <button class="carousel-btn next" id="nextBtn">❯</button>
+<!-- ===== HERO SECTION ===== -->
+<section class="hero-banner container">
 
-            <div class="carousel-dots" id="carouselDots"></div>
+    <div class="hero-content">
+        <h1>Ride Further. Live Better.</h1>
+        <p>Explore premium road, mountain & hybrid cycles crafted for performance and adventure.</p>
+        <a href="categories.html" class="cta-button">Shop All Cycles</a>
+    </div>
 
+    <!-- Carousel -->
+    <div class="carousel">
+        <div class="carousel-track" id="carouselTrack">
+            <img src="images/cyclist-riding-bike-open-road.webp" alt="Road Cycling" class="slide">
+            <img src="images/mountain bike cycle.jpg" alt="Mountain Bike" class="slide">
+            <img src="images/hybrid bikecycle.avif" alt="Hybrid Cycle" class="slide">
         </div>
 
-    </section>
+        <button class="carousel-btn prev" id="prevBtn">❮</button>
+        <button class="carousel-btn next" id="nextBtn">❯</button>
 
-    <hr/>
-        </section>
+        <div class="carousel-dots" id="carouselDots"></div>
+    </div>
 
-        <hr />
+</section>
 
-        <section class="featured-products container">
-            <h3>Featured Cycles of the Month</h3>
-            <div class="product-grid">
-                <article class="product-card">
-                    <img src="images/road bike cycle.jpg" alt="Velocity Pro Road Bike" />
-                    <h4>Velocity Pro</h4>
-                    <p class="category">Road Cycling</p>
-                    <p class="price">12,899/-</p>
-                    <a href="#" class="view-details">View Details</a>
-                </article>
+<hr>
 
-                <article class="product-card">
-                    <img src="images/mountain bike cycle.jpg" alt="Trail Master Mountain Bike" />
-                    <h4>Trail Master XT</h4>
-                    <p class="category">Mountain Biking</p>
-                    <p class="price">24,450/-</p>
-                    <a href="#" class="view-details">View Details</a>
-                </article>
+<!-- ===== FEATURED PRODUCTS ===== -->
+<section class="featured-products container">
+    <h2>Featured Cycles of the Month</h2>
 
-                <article class="product-card">
-                    <img src="images/hybrid bikecycle.avif" alt="City Commuter Hybrid Bike" />
-                    <h4>City Commuter</h4>
-                    <p class="category">Hybrid / City</p>
-                    <p class="price">17999/-</p>
-                    <a href="#" class="view-details">View Details</a>
-                </article>
+    <div class="product-grid">
 
-                <article class="product-card">
-                    <img src="images/avon cycle.jpg" alt="Perfect Ride" />
-                    <h4>Avon Cycle</h4>
-                    <p class="category">All In One</p>
-                    <p class="price">14999/-</p>
-                    <a href="#" class="view-details">View Details</a>
-                </article>
+        <article class="product-card">
+            <img src="images/road bike cycle.jpg" alt="Velocity Pro Road Bike">
+            <h3>Velocity Pro</h3>
+            <p class="category">Road Cycling</p>
+            <p class="price">₹12,899</p>
+            <a href="#" class="view-details">View Details</a>
+        </article>
 
-                <article class="product-card">
-                    <img src="images/ktm cycles.jpg" alt="Know The MArk" />
-                    <h4>Ktm Cycle</h4>
-                    <p class="category">Brand Value</p>
-                    <p class="price">20999/-</p>
-                    <a href="#" class="view-details">View Details</a> 
-                </article>
-            </div>
-        </section>
+        <article class="product-card">
+            <img src="images/mountain bike cycle.jpg" alt="Trail Master XT">
+            <h3>Trail Master XT</h3>
+            <p class="category">Mountain Biking</p>
+            <p class="price">₹24,450</p>
+            <a href="#" class="view-details">View Details</a>
+        </article>
 
-        <hr />
+        <article class="product-card">
+            <img src="images/hybrid bikecycle.avif" alt="City Commuter">
+            <h3>City Commuter</h3>
+            <p class="category">Hybrid / City</p>
+            <p class="price">₹17,999</p>
+            <a href="#" class="view-details">View Details</a>
+        </article>
 
-        <section class="quick-links container">
-            <h3>Quick Links & Services</h3>
-            <div class="link-modules">
-                <a class="module-card" href="events.html">
-                    <h4>Upcoming Events</h4>
-                    <p>Join our group rides and workshops.</p>
-                </a>
-                <a class="module-card" href="blog.html">
-                    <h4>Maintenance Tips</h4>
-                    <p>Keep your cycle in peak condition.</p>
-                </a>
-                <a class="module-card" href="storelocator.html">
-                    <h4>Find a Store</h4>
-                    <p>Visit us for professional service.</p>
-                </a>
-            </div>
-        </section>
-    </main>
+        <article class="product-card">
+            <img src="images/avon cycle.jpg" alt="Avon Cycle">
+            <h3>Avon Cycle</h3>
+            <p class="category">All In One</p>
+            <p class="price">₹14,999</p>
+            <a href="#" class="view-details">View Details</a>
+        </article>
 
-    <!-- FontAwesome Icons -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+        <article class="product-card">
+            <img src="images/ktm cycles.jpg" alt="KTM Cycle">
+            <h3>KTM Cycle</h3>
+            <p class="category">Brand Value</p>
+            <p class="price">₹20,999</p>
+            <a href="#" class="view-details">View Details</a>
+        </article>
 
+    </div>
+</section>
+
+<hr>
+
+<!-- ===== QUICK LINKS ===== -->
+<section class="quick-links container">
+    <h2>Quick Links & Services</h2>
+
+    <div class="link-modules">
+        <a href="events.html" class="module-card">
+            <h3>Upcoming Events</h3>
+            <p>Join our group rides & workshops.</p>
+        </a>
+
+        <a href="blog.html" class="module-card">
+            <h3>Maintenance Tips</h3>
+            <p>Keep your cycle in top condition.</p>
+        </a>
+
+        <a href="storelocator.html" class="module-card">
+            <h3>Find a Store</h3>
+            <p>Visit us for professional service.</p>
+        </a>
+    </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
 <footer class="site-footer">
 
     <div class="footer-container">
 
-        <!-- Column 1: About / Branding -->
         <div class="footer-col">
             <h2 class="footer-logo">Surana Cycles</h2>
-            <p>
-                Your trusted partner for bicycles, accessories & premium service since 1998.
-            </p>
+            <p>Your trusted partner for bicycles & accessories since 1998.</p>
         </div>
 
-        <!-- Column 2: Quick Links -->
         <div class="footer-col">
             <h3>Quick Links</h3>
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="categories.html">Categories</a></li>
                 <li><a href="brands.html">Brands</a></li>
-                <li><a href="about.html">About Us</a></li>
+                <li><a href="about.html">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
 
-        <!-- Column 3: Contact Info -->
         <div class="footer-col">
-            <h3>Contact Us</h3>
-            <p><strong>Address:</strong> Surana Cycles, Station Road, Pune, Maharashtra</p>
-            <p><strong>Email:</strong> <a href="mailto:info@suranacycles.com">info@suranacycles.com</a></p>
-            <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+            <h3>Contact</h3>
+            <p>Station Road, Pune, Maharashtra</p>
+            <p>Email: <a href="mailto:info@suranacycles.com">info@suranacycles.com</a></p>
+            <p>Phone: <a href="tel:+919876543210">+91 98765 43210</a></p>
         </div>
 
-        <!-- Column 4: Social -->
         <div class="footer-col">
             <h3>Follow Us</h3>
             <div class="social-links">
@@ -175,19 +191,16 @@ PE html>
                 <a href="#"><i class="fab fa-youtube"></i></a>
                 <a href="#"><i class="fab fa-whatsapp"></i></a>
             </div>
-            <p class="contact-email">info@suranacycles.com</p>
         </div>
 
     </div>
 
-    <!-- Bottom Bar -->
     <div class="footer-bottom">
         © 2025 Surana Cycles | Ride With Passion 🚴‍♂️
     </div>
 
 </footer>
 
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

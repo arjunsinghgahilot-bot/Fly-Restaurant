@@ -48,3 +48,154 @@
         updateCarousel();
     }, 3000);
 </script>
+window.addEventListener("scroll", () => {
+    const header = document.querySelector(".main-header");
+    if (window.scrollY > 20) {
+        header.classList.add("scrolled");
+    } else {
+        header.classList.remove("scrolled");
+    }
+});
+
+/* ===== ABOUT PAGE ANIMATIONS ===== */
+const revealElements = document.querySelectorAll(
+  ".story-section, .value-card, .team-member"
+);
+
+const revealOnScroll = new IntersectionObserver(
+  entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = 1;
+        entry.target.style.transform = "translateY(0)";
+      }
+    });
+  },
+  { threshold: 0.2 }
+);
+
+revealElements.forEach(el => {
+  el.style.opacity = 0;
+  el.style.transform = "translateY(40px)";
+  el.style.transition = "0.8s ease";
+  revealOnScroll.observe(el);
+});
+
+/* ===== ACCESSORIES FILTER UI ===== */
+
+// Price range display
+const priceRange = document.getElementById("acc-price-range");
+const priceOutput = document.getElementById("current-acc-price");
+
+if (priceRange && priceOutput) {
+    priceOutput.textContent = priceRange.value;
+
+    priceRange.addEventListener("input", () => {
+        priceOutput.textContent = priceRange.value;
+    });
+}
+
+/* Scroll reveal animation */
+const accItems = document.querySelectorAll(
+    ".product-card, .sidebar"
+);
+
+const accObserver = new IntersectionObserver(
+    entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = 1;
+                entry.target.style.transform = "translateY(0)";
+            }
+        });
+    },
+    { threshold: 0.15 }
+);
+
+accItems.forEach(item => {
+    item.style.opacity = 0;
+    item.style.transform = "translateY(40px)";
+    item.style.transition = "0.8s ease";
+    accObserver.observe(item);
+});
+
+const posts = document.querySelectorAll('.post-card');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = 1;
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.15 });
+
+posts.forEach(post => {
+  post.style.opacity = 0;
+  post.style.transform = 'translateY(40px)';
+  observer.observe(post);
+});
+
+const brandCards = document.querySelectorAll('.brand-card');
+
+const brandObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.2 });
+
+brandCards.forEach(card => {
+  card.classList.add('hidden');
+  brandObserver.observe(card);
+});
+
+const contactItems = document.querySelectorAll(
+  '.contact-form-section, .contact-info'
+);
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.2 });
+
+contactItems.forEach(item => {
+  item.classList.add('hidden');
+  observer.observe(item);
+});
+
+const events = document.querySelectorAll('.event-card');
+
+const eventObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, { threshold: 0.2 });
+
+events.forEach(event => {
+  event.classList.add('hidden');
+  eventObserver.observe(event);
+});
+
+const tabs = document.querySelectorAll('.account-tab');
+const panels = document.querySelectorAll('.tab-panel');
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', e => {
+    e.preventDefault();
+
+    tabs.forEach(t => t.classList.remove('active'));
+    panels.forEach(p => p.classList.remove('active'));
+
+    tab.classList.add('active');
+    const target = document.querySelector(tab.getAttribute('href'));
+    if (target) target.classList.add('active');
+  });
+});
+

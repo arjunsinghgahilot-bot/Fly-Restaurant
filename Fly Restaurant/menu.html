@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fly Restaurant | Fine Dining</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="images/Fly Restaurant Logo.jpg" alt="Fly Restaurant">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="services.html">Services</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- MENU HERO -->
+<section class="menu-hero">
+  <h1>Our Signature Menu</h1>
+  <p>A Luxury Culinary Experience</p>
+</section>
+
+<!-- MENU PREVIEW -->
+<section id="menu-preview" class="luxury-menu-preview">
+  <h2 class="section-title">Our Menu</h2>
+  <p class="section-subtitle">A Curated Culinary Journey</p>
+
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <span class="menu-icon">🥗</span>
+      <h3>Appetizers</h3>
+      <p class="menu-desc">
+        Begin your experience with refined starters crafted to awaken your palate.
+      </p>
+      <p class="menu-list">Bruschetta • Spring Rolls • Soup Selection</p>
+    </div>
+
+    <div class="menu-card">
+      <span class="menu-icon">🍽️</span>
+      <h3>Main Course</h3>
+      <p class="menu-desc">
+        Signature dishes blending authentic flavors with modern presentation.
+      </p>
+      <p class="menu-list">Grilled Specialties • Pasta • Seafood</p>
+    </div>
+
+    <div class="menu-card">
+      <span class="menu-icon">🍰</span>
+      <h3>Desserts</h3>
+      <p class="menu-desc">
+        Handcrafted desserts designed to perfectly end your meal.
+      </p>
+      <p class="menu-list">Tiramisu • Cheesecake • Seasonal Specials</p>
+    </div>
+
+    <div class="menu-card">
+      <span class="menu-icon">🥂</span>
+      <h3>Beverages</h3>
+      <p class="menu-desc">
+        Refreshing drinks and warm beverages curated for every mood.
+      </p>
+      <p class="menu-list">Fresh Juices • Cocktails • Coffee & Tea</p>
+    </div>
+
+    <div class="menu-card">
+      <span class="menu-icon">⭐</span>
+      <h3>Chef’s Special</h3>
+      <p class="menu-desc">
+        Exclusive creations personally recommended by our chefs.
+      </p>
+      <p class="menu-list">Daily Specials • Tasting Menu</p>
+    </div>
+
+    <div class="menu-card">
+      <span class="menu-icon">🍷</span>
+      <h3>Bar Selection</h3>
+      <p class="menu-desc">
+        Premium spirits, wines, and signature handcrafted cocktails.
+      </p>
+      <p class="menu-list">Wines • Spirits • Signature Cocktails</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CATEGORY FILTER -->
+<section class="menu-filter">
+  <button onclick="filterMenu('all')">All</button>
+  <button onclick="filterMenu('starter')">Starters</button>
+  <button onclick="filterMenu('main')">Main Course</button>
+  <button onclick="filterMenu('dessert')">Desserts</button>
+  <button onclick="filterMenu('beverage')">Beverages</button>
+  <button onclick="filterMenu('special')">Chef’s Special</button>
+</section>
+
+<!-- DYNAMIC MENU GRID -->
+<section class="menu-section">
+  <div class="menu-grid" id="menuGrid">
+    <!-- JS menu cards yahan load honge -->
+  </div>
+</section>
+
+ <!-- FOOTER -->
+<footer class="luxury-footer">
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-col brand">
+      <img src="images/Fly Restaurant Logo.jpg" alt="Fly Restaurant">
+      <p>
+        Fly Restaurant offers a luxurious fine-dining experience with
+        handcrafted dishes, premium ingredients and royal hospitality.
+      </p>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="contact">
+        <li>📍 Fly Restaurant, Premium Complex, Necklace Road, Pune, Maharashtra - 412365</li>
+        <li>📞 +91 80563 91487</li>
+        <li>✉️ info@flyrestaurant.com</li>
+        <li>🕒 11:00 AM – 11:00 PM</li>
+      </ul>
+    </div>
+
+    <!-- SOCIAL -->
+    <div class="footer-col">
+      <h4>Follow Us</h4>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <p>© 2025 Fly Restaurant. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <p style="margin-top: 1rem; font-size: 0.9rem;">Fine Dining | Premium Service | Unforgettable Experience</p>
+
+
+<script src="script.js"></script>
+</body>
+</html>
